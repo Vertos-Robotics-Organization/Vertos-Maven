@@ -1,8 +1,8 @@
 {
     "fileName": "VertosEncoder.json",
     "name": "VertosEncoder",
-    "version": "0.3.0",
-    "wpilibYear": "2027_alpha7",
+    "version": "0.4.0",
+    "wpilibVersion": "2027.1-1",
     "uuid": "24bb31a8-6fbc-4914-9dd4-def875e3d587",
     "mavenUrls": ["https://vertos-robotics-organization.github.io/Vertos-Maven/"],
     "jsonUrl": "https://vertos-robotics-organization.github.io/Vertos-Maven/VertosEncoder.json",
@@ -10,14 +10,14 @@
         {
             "groupId": "com.vertos.frc",
             "artifactId": "VertosEncoder-java",
-            "version": "0.3.0"
+            "version": "0.4.0"
         }
     ],
     "jniDependencies": [
         {
             "groupId": "com.vertos.frc",
             "artifactId": "VertosEncoder-driver",
-            "version": "0.3.0",
+            "version": "0.4.0",
             "skipInvalidPlatforms": true,
             "isJar": false,
             "validPlatforms": [
@@ -31,7 +31,7 @@
         {
             "groupId": "com.vertos.frc",
             "artifactId": "VertosEncoder-cpp",
-            "version": "0.3.0",
+            "version": "0.4.0",
             "libName": "VertosEncoder",
             "headerClassifier": "headers",
             "sharedLibrary": false,
@@ -45,7 +45,7 @@
         {
             "groupId": "com.vertos.frc",
             "artifactId": "VertosEncoder-driver",
-            "version": "0.3.0",
+            "version": "0.4.0",
             "libName": "VertosEncoderDriver",
             "headerClassifier": "headers",
             "sharedLibrary": false,
